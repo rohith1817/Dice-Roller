@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dice Roller</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Dice Roller</h1>
+
+    <div class="dice" id="dice" data-face="1" aria-hidden="false">
+      <span class="dot pos1"></span>
+      <span class="dot pos2"></span>
+      <span class="dot pos3"></span>
+
+      <span class="dot pos4"></span>
+      <span class="dot pos5"></span>
+      <span class="dot pos6"></span>
+
+      <span class="dot pos7"></span>
+      <span class="dot pos8"></span>
+      <span class="dot pos9"></span>
+    </div>
+
+    <div class="controls">
+      <button id="rollBtn" class="btn">Roll Dice</button>
+      <button id="resetBtn" class="btn ghost">Reset</button>
+    </div>
+
+    <p id="result" class="result">Click “Roll Dice” to roll.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
